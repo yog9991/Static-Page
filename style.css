@@ -1,0 +1,89 @@
+/* style.css - beginner-friendly, commented CSS for a modern static site */
+
+:root{
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --text:#0f1724;
+  --muted:#586174;
+  --accent:#0066ff; /* primary accent */
+  --accent-2:#00c2a8; /* secondary accent */
+  --shadow: 0 6px 18px rgba(16,24,40,0.06);
+}
+
+/* Basic reset and typography */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color:var(--text);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+}
+
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+
+/* Header / nav */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter: blur(6px);
+  background: rgba(255,255,255,0.75);
+  border-bottom:1px solid rgba(16,24,40,0.04);
+}
+.nav-container{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-weight:700;color:var(--accent);font-size:1.15rem}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:18px}
+.main-nav a{color:var(--text);text-decoration:none;padding:8px 10px;border-radius:6px;transition:background .18s,transform .18s}
+.main-nav a:hover{background:rgba(0,102,255,0.06);transform:translateY(-2px)}
+
+/* Hero */
+.hero{padding:80px 0;background:linear-gradient(180deg, #ffffff 0%, #f6f8fb 100%)}
+.hero-inner{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.hero-title{font-size:2.2rem;margin:0;color:var(--text)}
+.hero-sub{color:var(--muted);max-width:60ch}
+
+/* Buttons */
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;border:0;cursor:pointer;font-weight:600;text-decoration:none}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;box-shadow:var(--shadow);transition:transform .16s,box-shadow .16s}
+.btn.primary:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,102,255,0.12)}
+
+/* Sections */
+.section-title{font-size:1.4rem;margin:10px 0 20px}
+
+/* Features cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);padding:20px;border-radius:12px;box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(16,24,40,0.08)}
+.card-icon{font-size:1.8rem;margin-bottom:8px}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:center}
+.image-placeholder{background:linear-gradient(135deg,#e6f7f5,#eef6ff);height:200px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:600}
+
+/* Contact form */
+.contact-form{display:flex;flex-direction:column;gap:10px;max-width:640px}
+.contact-form label{font-size:0.9rem;color:var(--muted)}
+.contact-form input,.contact-form textarea{padding:10px;border-radius:8px;border:1px solid rgba(16,24,40,0.06);background:white}
+.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 6px 18px rgba(0,102,255,0.06)}
+.form-message{margin-top:8px;color:var(--accent-2);font-weight:600}
+
+/* Footer */
+.site-footer{padding:28px 0;margin-top:40px;background:transparent;color:var(--muted)}
+
+/* Responsive adjustments */
+@media (max-width:900px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .cards{grid-template-columns:1fr}
+  .hero{padding:56px 0}
+  .hero-title{font-size:1.6rem}
+  .nav-container{padding:10px 0}
+  .main-nav ul{gap:10px}
+}
+
+/* Smooth scroll behavior for anchor links */
+html{scroll-behavior:smooth}

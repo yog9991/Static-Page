@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Modern Static Site</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Simple, beginner-friendly static site using vanilla HTML/CSS/JS -->
+  </head>
+  <body>
+    <!-- Sticky Navigation -->
+    <header class="site-header">
+      <div class="container nav-container">
+        <div class="logo">MyBrand</div>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h1 class="hero-title">Beautiful, Simple Websites</h1>
+        <p class="hero-sub">We design modern, responsive static websites using clean code and thoughtful layout.</p>
+        <p>
+          <a href="#contact" class="btn primary">Get In Touch</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="services" class="features container">
+      <h2 class="section-title">Our Features</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">⚡</div>
+          <h3>Fast Performance</h3>
+          <p>Optimized markup and lightweight assets for quick load times across devices.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🎨</div>
+          <h3>Modern Design</h3>
+          <p>Clean, professional layouts with attention to typography and spacing.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🔒</div>
+          <h3>Secure</h3>
+          <p>Static sites minimize server-side risks and are easy to host securely.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about container">
+      <h2 class="section-title">About Us</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>We are a small team focused on building approachable, maintainable websites. Our process is simple: listen, design, build, and refine.</p>
+          <p>We prioritize accessibility, performance, and ease-of-use so your site works for everyone.</p>
+        </div>
+        <div class="about-image">
+          <!-- Image placeholder: replace with an actual image if desired -->
+          <div class="image-placeholder">Image Placeholder</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact container">
+      <h2 class="section-title">Contact Us</h2>
+      <form id="contactForm" class="contact-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="btn primary">Send Message</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> MyBrand. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
